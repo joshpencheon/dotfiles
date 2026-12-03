@@ -20,6 +20,10 @@ gestures {
 
 recent-windows {
     open-delay-ms 200
+
+    highlight {
+        corner-radius 12
+    }
 }
 
 layout {
