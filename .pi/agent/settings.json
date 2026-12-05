@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "packages": [
     "npm:pi-sandbox"
   ],
@@ -12,5 +12,6 @@
   },
   "quietStartup": true,
   "enableInstallTelemetry": false,
-  "doubleEscapeAction": "tree"
+  "doubleEscapeAction": "tree",
+  "defaultThinkingLevel": "low"
 }
