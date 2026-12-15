@@ -1,10 +1,10 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
     "npm:pi-sandbox"
   ],
   "defaultProvider": "fireworks",
-  "defaultModel": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
+  "defaultModel": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
   "hideThinkingBlock": false,
   "showHardwareCursor": true,
   "terminal": {
