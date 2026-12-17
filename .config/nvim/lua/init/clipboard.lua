@@ -8,7 +8,7 @@ end
 
 vim.api.nvim_create_autocmd("TextYankPost", {
     pattern = "*",
-    callback = function() vim.highlight.on_yank({timeout = 500}) end,
+    callback = function() vim.hl.hl_op({timeout = 500}) end,
     desc = "Visually highlight yanked region",
     group = vim.api.nvim_create_augroup("YankHighlight", {})
 })
