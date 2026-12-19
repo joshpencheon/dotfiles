@@ -4,7 +4,7 @@
     "npm:pi-sandbox"
   ],
   "defaultProvider": "fireworks",
-  "defaultModel": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+  "defaultModel": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
   "hideThinkingBlock": false,
   "showHardwareCursor": true,
   "terminal": {
