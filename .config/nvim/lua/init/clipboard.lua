@@ -1,10 +1,8 @@
--- use system (+ selection) clipboard by default, unless
--- running in an SSH session; in which case, nvim 0.11+
--- will automatically enable the OSC52 clipboard provider
--- for the unnamed registers.
-if not vim.env.SSH_TTY then
-  vim.opt.clipboard:prepend { "unnamed", "unnamedplus" }
-end
+-- use system (+ selection) clipboard by default, which will use:
+--   pbcopy/pbpaste on macOS or wl-copy/wl-paste on Wayland,
+--   otherwise the tmux clipboard if within tmux,
+--   otherwise OSC52 sequences if the terminal allows.
+vim.opt.clipboard:prepend { "unnamed", "unnamedplus" }
 
 vim.api.nvim_create_autocmd("TextYankPost", {
     pattern = "*",
