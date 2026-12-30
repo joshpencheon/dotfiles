@@ -37,10 +37,12 @@ binds {
     Mod+Ctrl+Up    { move-window-up; }
     Mod+Ctrl+Right { move-column-right; }
 
-    Mod+Page_Down      { focus-workspace-down; }
-    Mod+Page_Up        { focus-workspace-up; }
-    Mod+Ctrl+Page_Down { move-column-to-workspace-down; }
-    Mod+Ctrl+Page_Up   { move-column-to-workspace-up; }
+    Mod+Page_Down            { focus-workspace-down; }
+    Mod+Page_Up              { focus-workspace-up; }
+    Mod+Ctrl+Page_Down       { move-column-to-workspace-down; }
+    Mod+Ctrl+Page_Up         { move-column-to-workspace-up; }
+    Mod+Ctrl+Shift+Page_Down { move-column-to-new-workspace-below; }
+    Mod+Ctrl+Shift+Page_Up   { move-column-to-new-workspace-above; }
 
     // Stack windows within columns.
     Mod+BracketLeft  { consume-or-expel-window-left; }
